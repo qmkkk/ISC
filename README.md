@@ -39,8 +39,9 @@ The RTL runs exercise the full datapaths against their reference results.
 The CORDIC script is a software model for the exactness-boundary example.
 
 Build outputs and generated JSON results go under `build/`. Set
-`ISC_BUILD_DIR` to choose another directory, preferably on the Linux
-filesystem when running under WSL.
+`ISC_BUILD_DIR` to choose another directory. Under WSL, use a
+disk-backed Linux directory with several gigabytes available for the
+four-core simulations. A memory-backed `/tmp` can run out of space.
 
 ## CV32E40P system checks
 
