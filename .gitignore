@@ -1,0 +1,11 @@
+# Generated simulation and FPGA outputs
+/build/
+/deps/
+__pycache__/
+*.py[cod]
+*.log
+*.jou
+*.dcp
+*.vcd
+*.fst
+.Xil/

@@ -1,0 +1,17 @@
+Invariant-Sufficient Checkpointing (ISC) v2
+
+The OpenC910 radix-16 files under rtl/c910 retain their upstream
+copyright notices. They originate from:
+
+  OpenC910
+  Copyright 2019-2021 T-Head Semiconductor Co., Ltd.
+  Apache License, Version 2.0
+  https://github.com/T-head-Semi/openc910/tree/e0c4ad8ec7f8c70f649d826ebd6c949086453272
+
+ct_vfdsu_srt_radix16_preempt.v is an ISC adaptation of
+ct_vfdsu_srt_radix16_with_sqrt.v and includes a change notice.
+ct_vfdsu_srt_radix16_bound_table.v is the upstream lookup table.
+
+The optional system simulations use a separate checkout of OpenHW
+CV32E40P and are subject to that project's license for those files.
+No CV32E40P RTL is distributed with this repository.
